@@ -1,0 +1,203 @@
+:root {
+    --bg: #0e0d1b;
+    --card: #1a1830;
+    --orange: #FF6B35;
+    --cyan: #00D4AA;
+    --text: #ffffff;
+    --text-muted: rgba(255,255,255,0.5);
+    --text-faint: rgba(255,255,255,0.3);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.logo {
+    font-size: 48px;
+    margin-bottom: 12px;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 16px;
+    margin-top: 4px;
+}
+
+/* Links grid */
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    background: var(--card);
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--text);
+    transition: background 0.2s;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.card:hover {
+    background: #221f40;
+}
+
+.card .icon {
+    font-size: 24px;
+}
+
+.card .label {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* Legal pages */
+.page-header {
+    margin-bottom: 32px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.page-header .effective {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--cyan);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.legal h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 28px 0 12px;
+    color: var(--orange);
+}
+
+.legal h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 20px 0 8px;
+}
+
+.legal p, .legal li {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.legal ul, .legal ol {
+    padding-left: 24px;
+    margin-bottom: 16px;
+}
+
+.legal li {
+    margin-bottom: 6px;
+}
+
+.legal a {
+    color: var(--cyan);
+}
+
+.legal strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* Support page */
+.support-card {
+    background: var(--card);
+    border-radius: 14px;
+    padding: 24px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.support-card h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.support-card p {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.support-card a {
+    color: var(--cyan);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.support-card a:hover {
+    text-decoration: underline;
+}
+
+.faq-item {
+    margin-bottom: 20px;
+}
+
+.faq-item h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--text);
+}
+
+.faq-item p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    margin-top: 48px;
+    text-align: center;
+    color: var(--text-faint);
+    font-size: 13px;
+}
